@@ -63,17 +63,22 @@ print(f"Cálculo: {d5} + {d4} + {d3} + {d2} + {d1} = {d1 + d2 + d3 + d4 + d5}")
 #Escreva um algoritmo que calcula a média da disciplina, seu algoritmo deverá receber as três notas (NAC, AM e PS) e deverá imprimir o valor da média.
 #MEDIA = (2 ∗ NAC + 3 ∗ AM + 5 ∗ P S)/10
 
+notaANC = float(input("Digite a nota NAC: "))
+notaAM = float(input("Digite a nota AM: "))
+notaPS = float(input("Digite a nota PS: "))
+media = ((2 * notaANC) + (3 * notaAM) + (5 * notaPS)) / 10
 
+print(f"O valor da média é: {media}")
 
+#14. As casas de São Paulo estão recebendo o carnê do IPTU com duas opções de pagamento: à vista ou em 10 vezes.
+#Sua tarefa é desenvolver um programa/algoritmo onde o usuário informa (digita) o valor total à vista e o valor de cada parcela.
+#Seu programa imprime o desconto em percentual dado pela prefeitura para pagamento à vista.
 
+valorTotal = float(input("Digite o valor total à vista: "))
+valorParcela = float(input("Digite o valor de cada parcela: "))
+valorTotalParcelado =  valorParcela * 10
+valorDesc = ((valorTotalParcelado - valorTotalParcelado) / valorTotalParcelado) * 100
 
-
-
-
-
-
-
-
-
+print(f"O desconto em percentual dado pela prefeitura para pagamento à vista é: {valorDesc}")
 
 
